@@ -1,0 +1,16 @@
+cluster_id = "local-kafka-mvp"
+heartbeat_ms = 150
+election_min_ms = 600
+election_max_ms = 1200
+
+[[nodes]]
+id = "one"
+url = "http://127.0.0.1:8080"
+
+[[nodes]]
+id = "two"
+url = "http://127.0.0.1:8081"
+
+[[nodes]]
+id = "three"
+url = "http://127.0.0.1:8082"
